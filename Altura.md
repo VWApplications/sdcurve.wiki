@@ -1,6 +1,6 @@
-## Endpoints para curva de crescimento (Altura)
+# Endpoints para curva de crescimento (Altura)
 
-### /api/growth-curve/height/male-years/
+## /api/growth-curve/height/male-years/
 
 ![cim3-20](https://user-images.githubusercontent.com/14116020/40089804-34a2684a-5884-11e8-8ee1-94827a7159f9.png)
 
@@ -22,7 +22,7 @@ Saídas:
   - graphic: Reordenação dos dados para plotagem.
 ```
 
-### /api/growth-curve/height/male-months/
+## /api/growth-curve/height/male-months/
 
 ![cim0-36](https://user-images.githubusercontent.com/14116020/40089803-347c58a8-5884-11e8-85b9-d3d1d1407952.png)
 
@@ -43,7 +43,7 @@ Saídas:
   - percentis_97: Curva de 97%
 ```
 
-### /api/growth-curve/height/female-years/
+## /api/growth-curve/height/female-years/
 
 ![cif3-20](https://user-images.githubusercontent.com/14116020/40089802-345a30c0-5884-11e8-868f-01c094640f99.png)
 
@@ -65,7 +65,7 @@ Saídas:
   - graphic: Reordenação dos dados para plotagem.
 ```
 
-### /api/growth-curve/height/female-months/
+## /api/growth-curve/height/female-months/
 
 ![cif0-36](https://user-images.githubusercontent.com/14116020/40089801-342b6628-5884-11e8-9861-87fc667f4d6e.png)
 
@@ -87,7 +87,7 @@ Saídas:
   - graphic: Reordenação dos dados para plotagem.
 ```
 
-### /api/growth-curve/height/result/
+## /api/growth-curve/height/result/
 
 ```
 Entradas:
